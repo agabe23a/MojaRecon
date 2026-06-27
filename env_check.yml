@@ -1,0 +1,18 @@
+id: exposed-env-file
+info:
+  name: Exposed .env Configuration File
+  author: Agabe
+  severity: critical
+
+http:
+  - method: GET
+    path:
+      - "/.env"
+    matchers:
+      - type: word
+        words:
+          - "DB_PASSWORD"
+          - "AWS_SECRET"
+        condition: or
+        part: body
+  

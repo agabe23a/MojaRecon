@@ -1,0 +1,13 @@
+admin
+login
+api
+uploads
+backup
+config.php
+dashboard
+robots.txt
+.env
+test
+images
+css
+js

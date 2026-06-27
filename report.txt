@@ -1,0 +1,7 @@
+
+[*] Initiating Bluetooth Low Energy (BLE) Radar...
+[*] Scanning physical airspace for RF signatures. Please wait (10-15s)...
+
+[!] 'termux-api' package missing. Run: pkg install termux-api
+
+
